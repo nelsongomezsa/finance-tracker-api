@@ -115,6 +115,6 @@ mvn test
 
 ## Autor
 
-**Nelson Gómez Sánchez** · Desarrollo de software y datos · Java, SQL y Python · Buscando prácticas en IT en Madrid desde febrero de 2027 · [nelsongomezsa.github.io](https://nelsongomezsa.github.io) · [LinkedIn](https://www.linkedin.com/in/nelson-gómez-sánchez)
+**Nelson Gómez Sánchez** · Desarrollo de software y ciberseguridad · Java, TypeScript y SQL · Buscando prácticas en IT en Madrid · [nelsongomezsa.github.io](https://nelsongomezsa.github.io) · [LinkedIn](https://www.linkedin.com/in/nelson-gómez-sánchez)
 
 Licencia [MIT](LICENSE).
